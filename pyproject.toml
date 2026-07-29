@@ -1,0 +1,21 @@
+[project]
+name = "erpnext_quota"
+authors = [
+    { name = "Matiyas Solutions LLP", email = "business@matiyas.com"}
+]
+description = "App to manage ERPNext User and Space limitations"
+requires-python = ">=3.10"
+readme = "README.md"
+dynamic = ["version"]
+dependencies = [
+    # "frappe~=15.0.0" # Installed and managed by bench.
+]
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+# These dependencies are only installed when developer mode is enabled
+[tool.bench.frappe-dependencies]
+frappe = ">=15.0.0"
+# package_name = "~=1.1.0"
